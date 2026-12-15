@@ -10,8 +10,6 @@ use Tak\Asyncio\Loop;
 
 use Attribute;
 
-use Throwable;
-
 use function Tak\Asyncio\async;
 
 #[Attribute(Attribute::TARGET_METHOD | Attribute::IS_REPEATABLE)]

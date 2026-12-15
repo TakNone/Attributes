@@ -10,8 +10,6 @@ use Attribute;
 
 use ReflectionClass;
 
-use InvalidArgumentException;
-
 #[Attribute(Attribute::TARGET_ALL | Attribute::IS_REPEATABLE)]
 final class BindAs implements ValidatorInterface {
 	public function __construct(public string $class,public string $method = '__construct',public bool $spread = false){

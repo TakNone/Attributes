@@ -10,8 +10,6 @@ use Attribute;
 
 #[Attribute(Attribute::TARGET_METHOD | Attribute::IS_REPEATABLE)]
 final class TimeIt implements InvokeInterface {
-	private static array $cache = array();
-
 	public function __construct(public mixed $callable = null){
 	}
 	public function invoke(callable $callback,array $arguments) : mixed {

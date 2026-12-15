@@ -19,7 +19,7 @@ final class Operators implements ValidatorInterface {
 			'add' , '+' => $this->what + $value,
 			'sub' , '-' => $this->what - $value,
 			'mul' , '*' => $this->what * $value,
-			'div' , '+' => $this->what / $value,
+			'div' , '/' => $this->what / $value,
 			'mod' , '%' => $this->what % $value,
 			'pow' , '**' => $this->what ** $value,
 			'concat' , '.' => $this->what . $value,

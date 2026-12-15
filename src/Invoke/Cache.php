@@ -18,7 +18,7 @@ final class Cache implements InvokeInterface {
 	}
 	public function invoke(callable $callback,array $arguments) : mixed {
 		$timer = $this->ttl + microtime(true);
-		$reflection = new ReflectionFunction($callback);
+		$reflection = new ReflectionFunction($callback(...));
 		$hash = md5(strval($reflection));
 		if(array_key_exists($hash,self::$cache) === false || self::$cache[$hash]['expires_at'] <= microtime(true)){
 			self::$cache[$hash] = array('expires_at'=>$timer,'result'=>call_user_func_array($callback,$arguments));

@@ -8,8 +8,6 @@ use Tak\Attributes\ValidatorInterface;
 
 use Attribute;
 
-use InvalidArgumentException;
-
 #[Attribute(Attribute::TARGET_ALL | Attribute::IS_REPEATABLE)]
 final class To implements ValidatorInterface {
 	public function __construct(public string $type){
